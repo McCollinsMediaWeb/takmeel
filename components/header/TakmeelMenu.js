@@ -181,7 +181,7 @@ export default function TakmeelMenu() {
                         >
                             <Image
                                 src={prevImage}
-                                alt="Previous Background"
+                                alt=""
                                 fill
                                 style={{ objectFit: 'cover' }}
                                 priority
@@ -200,7 +200,7 @@ export default function TakmeelMenu() {
                 >
                     <Image
                         src={currentImage}
-                        alt="Current Background"
+                        alt=""
                         fill
                         style={{ objectFit: 'cover' }}
                         priority

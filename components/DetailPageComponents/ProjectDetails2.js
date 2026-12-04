@@ -75,7 +75,7 @@ export default function ProjectDetails2({ ThumbImage1, ThumbImage2, text1Heading
                 >
                     <div className='row align-items-center mb3'>
                         <div className='col-md-6' style={{ textAlign: locale === "ar" ? "right" : undefined }}>
-                            <div className='BlT2 text-uppercase'>{text1Heading}</div>
+                            <h2 className='BlT2 text-uppercase'>{text1Heading}</h2>
                             <div className='Det2T1'>
                                 {text1Desc}
                             </div>
@@ -101,7 +101,7 @@ export default function ProjectDetails2({ ThumbImage1, ThumbImage2, text1Heading
                             />
                         </div>
                         <div className='col-md-6' style={{ textAlign: locale === "ar" ? "right" : undefined }}>
-                            <div className='BlT2 text-uppercase mtm'>{text2Heading}</div>
+                            <h2 className='BlT2 text-uppercase mtm'>{text2Heading}</h2>
                             <div className='Det2T1'>
                                 {text2Desc}
                             </div>

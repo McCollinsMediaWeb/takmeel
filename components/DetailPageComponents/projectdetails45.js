@@ -413,14 +413,14 @@ export default function ProjectDetails45({ text1, text2, text3, imageSection1Tit
                     <div className='row'>
                         <div className='col-md-12' style={{ textAlign: locale === "ar" ? "right" : undefined }}>
                             <div className="BlT1 nunito-text text-uppercase">{text1}</div>
-                            <div className="BlT2 text-uppercase">{text2}​</div>
+                            <h2 className="BlT2 text-uppercase">{text2}​</h2>
                             <div className="BlT3">{text3}</div>
                         </div>
 
 
                         {GalleryImages?.length > 0 ? (
                             <>
-                                {imageSection1Title !== null && <div className='SbT1 col-md-12'>{imageSection1Title}</div>}
+                                {imageSection1Title !== null && <h3 className='SbT1 col-md-12'>{imageSection1Title}</h3>}
                                 <div className='col-md-12 PrDetSliderBox FxdHgtImage' ref={sliderRef}>
                                     <Slider ref={slickRef} {...settings}>
                                         {GalleryImages?.map((img, index) => (
@@ -453,7 +453,7 @@ export default function ProjectDetails45({ text1, text2, text3, imageSection1Tit
                         ) : null}
                         {GalleryImages1?.length > 0 ? (
                             <>
-                                {imageSection2Title !== null && <div className='SbT1 col-md-12'>{imageSection2Title}</div>}
+                                {imageSection2Title !== null && <h3 className='SbT1 col-md-12'>{imageSection2Title}</h3>}
 
                                 <div className='col-md-12 PrDetSliderBox FxdHgtImage' ref={sliderRef}>
                                     <Slider ref={slickRef} {...settings}>

@@ -87,7 +87,7 @@ const NewsDetailsClient = () => {
                     <div className='row'>
                         <div className='col-md-12'>
                             <div className="BlT1 nunito-text text-uppercase">{`${currentNews.date} | ${currentNews.category}`}</div>
-                            <div className="BlT2 text-uppercase">{currentNews.heading}​</div>
+                            <h1 className="BlT2 text-uppercase">{currentNews.heading}​</h1>
                             <div className="BlT3">{currentNews.subheading}</div>
                             <div style={{ marginTop: '25px' }} className="BlT3" dangerouslySetInnerHTML={{ __html: currentNews.content }} />
                         </div>

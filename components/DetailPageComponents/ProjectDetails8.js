@@ -134,7 +134,7 @@ export default function ProjectDetails8({ planData, data }) {
                             viewport={{ once: true, amount: 0.5 }}
                         >
                             <div className="BlT1 nunito-text text-uppercase">{t('amenitiesIcons.subTitle')}</div>
-                            <div className="BlT2 text-uppercase">{t('amenitiesIcons.title')}​</div>
+                            <h2 className="BlT2 text-uppercase">{t('amenitiesIcons.title')}​</h2>
                         </motion.div>
                         {data?.length > 0 ? (
                             data?.map((section, idx) => (
@@ -156,9 +156,9 @@ export default function ProjectDetails8({ planData, data }) {
                                         </div> */}
 
                                         {section?.amenity && (
-                                            <div className="AmnBoxTitle">
+                                            <h3 className="AmnBoxTitle">
                                                 <span className="AmnBoxTitleSpan">{section.amenity}</span>
-                                            </div>
+                                            </h3>
                                         )}
                                     </motion.div>
                                     <div className='AmnBoxLists'>
@@ -191,9 +191,9 @@ export default function ProjectDetails8({ planData, data }) {
                         ) : (
                             <>
                                 <div className='AmnBoxWrap'>
-                                    <div className='AmnBoxTitle'>
+                                    <h3 className='AmnBoxTitle'>
                                         <span className='AmnBoxTitleSpan'>Lot</span>
-                                    </div>
+                                    </h3>
                                     <div className='AmnBoxLists'>
                                         <div className='listItems'>
                                             <div className='row'>
@@ -304,9 +304,9 @@ export default function ProjectDetails8({ planData, data }) {
                                     </div>
                                 </div>
                                 <div className='AmnBoxWrap'>
-                                    <div className='AmnBoxTitle'>
+                                    <h3 className='AmnBoxTitle'>
                                         <span className='AmnBoxTitleSpan'>Indoor</span>
-                                    </div>
+                                    </h3>
                                     <div className='AmnBoxLists'>
                                         <div className='listItems'>
                                             <div className='row'>
@@ -417,9 +417,9 @@ export default function ProjectDetails8({ planData, data }) {
                                     </div>
                                 </div>
                                 <div className='AmnBoxWrap'>
-                                    <div className='AmnBoxTitle'>
+                                    <h3 className='AmnBoxTitle'>
                                         <span className='AmnBoxTitleSpan'>Outdoor</span>
-                                    </div>
+                                    </h3>
                                     <div className='AmnBoxLists'>
                                         <div className='listItems'>
                                             <div className='row'>

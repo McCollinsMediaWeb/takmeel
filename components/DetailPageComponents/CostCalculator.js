@@ -222,7 +222,7 @@ export default function CostCalculator({ }) {
             <div className='container'>
 
 
-                <div className='text-center BlT1A'>{t('DivineAlBarari.costCalculator.title')}</div>
+                <h2 className='text-center BlT1A'>{t('DivineAlBarari.costCalculator.title')}</h2>
 
                 <div className="tkc-grid">
                     {/* Form Section */}

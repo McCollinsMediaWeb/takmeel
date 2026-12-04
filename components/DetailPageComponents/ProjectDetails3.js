@@ -79,7 +79,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                         transition={{ duration: 0.8, ease: "easeOut" }}
                         viewport={{ once: true, amount: 0.5 }} // triggers when 50% of it is in view
                     >
-                        <div className='text-center Tst1'>Apartment Features</div>
+                        <h2 className='text-center Tst1'>Apartment Features</h2>
                     </motion.div>
                     <motion.div
                         initial={{ opacity: 0, y: 50 }}
@@ -95,7 +95,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                                             <div className='col-md-4'>
                                                 <div className='FeatureBox'>
                                                     <div className={`FeatureBoxIcon FeatureBoxIcon${item.iconNo}`}>&nbsp;</div>
-                                                    <div className='FeatureBoxT1'>{item.heading}</div>
+                                                    <h3 className='FeatureBoxT1'>{item.heading}</h3>
                                                     <div className='FeatureBoxT2 nunito-text'>{item.subHeading}</div>
                                                 </div>
                                             </div>
@@ -105,7 +105,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                                             <div className='col-md-4'>
                                                 <div className='FeatureBox'>
                                                     <div className='FeatureBoxIcon FeatureBoxIcon1'>&nbsp;</div>
-                                                    <div className='FeatureBoxT1'>We Designed Elements</div>
+                                                    <h3 className='FeatureBoxT1'>We Designed Elements</h3>
                                                     <div className='FeatureBoxT2 nunito-text'>EVERY ELEMENT DESIGNED TO FIT A
                                                         WELL-ROUNDED LIFESTYLE</div>
                                                 </div>
@@ -113,7 +113,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                                             <div className='col-md-4'>
                                                 <div className='FeatureBox'>
                                                     <div className='FeatureBoxIcon FeatureBoxIcon2'>&nbsp;</div>
-                                                    <div className='FeatureBoxT1'>Al Barari</div>
+                                                    <h3 className='FeatureBoxT1'>Al Barari</h3>
                                                     <div className='FeatureBoxT2 nunito-text'>Discover The Vibrant And Family-Friendly
                                                         Environment Of Al Barari Dubai.</div>
                                                 </div>
@@ -121,7 +121,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                                             <div className='col-md-4'>
                                                 <div className='FeatureBox'>
                                                     <div className='FeatureBoxIcon FeatureBoxIcon3'>&nbsp;</div>
-                                                    <div className='FeatureBoxT1'>WELLROUNDED LIFESTYLE</div>
+                                                    <h3 className='FeatureBoxT1'>WELLROUNDED LIFESTYLE</h3>
                                                     <div className='FeatureBoxT2 nunito-text'>Seamlessly Merge Work And Leisure </div>
                                                 </div>
                                             </div>
@@ -129,7 +129,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                                             <div className='col-md-4'>
                                                 <div className='FeatureBox'>
                                                     <div className='FeatureBoxIcon FeatureBoxIcon4'>&nbsp;</div>
-                                                    <div className='FeatureBoxT1'>We Designed Elements</div>
+                                                    <h3 className='FeatureBoxT1'>We Designed Elements</h3>
                                                     <div className='FeatureBoxT2 nunito-text'>EVERY ELEMENT DESIGNED TO FIT A
                                                         WELL-ROUNDED LIFESTYLE</div>
                                                 </div>
@@ -137,7 +137,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                                             <div className='col-md-4'>
                                                 <div className='FeatureBox'>
                                                     <div className='FeatureBoxIcon FeatureBoxIcon5'>&nbsp;</div>
-                                                    <div className='FeatureBoxT1'>Al Barari</div>
+                                                    <h3 className='FeatureBoxT1'>Al Barari</h3>
                                                     <div className='FeatureBoxT2 nunito-text'>Discover The Vibrant And Family-Friendly
                                                         Environment Of Al Barari Dubai.</div>
                                                 </div>
@@ -145,7 +145,7 @@ export default function ProjectDetails3({ mainimage1, data }) {
                                             <div className='col-md-4'>
                                                 <div className='FeatureBox'>
                                                     <div className='FeatureBoxIcon FeatureBoxIcon6'>&nbsp;</div>
-                                                    <div className='FeatureBoxT1'>WELLROUNDED LIFESTYLE</div>
+                                                    <h3 className='FeatureBoxT1'>WELLROUNDED LIFESTYLE</h3>
                                                     <div className='FeatureBoxT2 nunito-text'>Seamlessly Merge Work And Leisure </div>
                                                 </div>
                                             </div>

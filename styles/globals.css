@@ -4611,3 +4611,25 @@ body {
     margin-top: 20px;
   }
 }
+
+/* Preserve original div typography/spacing on semantic detail-page headings */
+h1.Txt2,
+h1.BlT2,
+h2.BlT2,
+h2.BlT1A,
+h2.ppT2,
+h2.PrdTxt2,
+h2.Tst1,
+h3.FeatureBoxT1 {
+  font-weight: normal;
+}
+
+h3.SbT1 {
+  font-weight: normal;
+  margin-bottom: 0;
+}
+
+h3.AmnBoxTitle {
+  font-weight: normal;
+  font-size: inherit;
+}

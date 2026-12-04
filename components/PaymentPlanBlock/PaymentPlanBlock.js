@@ -39,7 +39,7 @@ export default function PaymentPlanBlock({ title, subTitle, item1, item2, item3,
                                     ease: "easeInOut",
                                 }}
                             >
-                                <div className="BlT1A text-uppercase">{title}</div>
+                                <h2 className="BlT1A text-uppercase">{title}</h2>
                             </motion.div>
                         </motion.div>
                         <motion.div className="" variants={itemVariants}>

@@ -104,7 +104,7 @@ export default function ProjectDetails7({ mapimage, text1, text2, landmarks, map
                                     >
                                         <div>
                                             <motion.div className="" variants={itemVariants}>
-                                                <div className="BlT1A">{text1 ? text1 : "Takmeel Al Barari Properties"}</div>
+                                                <h2 className="BlT1A">{text1 ? text1 : "Takmeel Al Barari Properties"}</h2>
                                             </motion.div>
 
                                             <motion.div className="" variants={itemVariants}>

@@ -412,7 +412,7 @@ export default function ProjectDetails1({ text1, text2, text3, GalleryImages }) 
                     <div className='row'>
                         <div className='col-md-12' style={{ textAlign: locale === "ar" ? "right" : undefined }}>
                             <div className="BlT1 nunito-text text-uppercase">{text1}</div>
-                            <div className="BlT2 text-uppercase">{text2}​</div>
+                            <h2 className="BlT2 text-uppercase">{text2}​</h2>
                             <div className="BlT3">{text3}</div>
                         </div>
 

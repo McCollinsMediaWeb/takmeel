@@ -487,10 +487,10 @@ export default function DetailHero({
 
                                             </motion.div>
 
-                                            <motion.div className="Txt2 text-uppercase" variants={itemVariants}>
+                                            <motion.h1 className="Txt2 text-uppercase" variants={itemVariants}>
                                                 {text2}
                                                 {/* <TypingText words={[text2, text2, text2]} speed={200} pause={800} /> */}
-                                            </motion.div>
+                                            </motion.h1>
                                             <motion.div variants={itemVariants}>
                                                 <motion.div
                                                     className="Txt3 nunito-text"

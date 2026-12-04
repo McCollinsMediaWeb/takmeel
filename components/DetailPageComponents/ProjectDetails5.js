@@ -67,9 +67,9 @@ export default function ProjectDetails5({ panoramaimage }) {
                     <div className='text-center PrdTxt1 nunito-text text-uppercase'>
                         Experience a 360° Virtual Property Tour
                     </div>
-                    <div className='text-center PrdTxt2'>
+                    <h2 className='text-center PrdTxt2'>
                         Discover a Fully Interactive 360° Panorama
-                    </div>
+                    </h2>
                     <div className='View360Box position-relative'>
                         <div
                             className="boxC1"

@@ -71,7 +71,7 @@ export default function CtaBroker({ planData }) {
                                 <div className="container">
                                     <div className="row BrockerFlex">
                                         <div className="col-md-9">
-                                            <div className="Br1 BlT2 text-uppercase">{t('DivineAlBarari.registerBrokerSection.title')}</div>
+                                            <h2 className="Br1 BlT2 text-uppercase">{t('DivineAlBarari.registerBrokerSection.title')}</h2>
                                             <div className="Br1 BlT3">{t('DivineAlBarari.registerBrokerSection.subTitle')}</div>
                                         </div>
                                         <div className="col-md-3">

@@ -236,7 +236,7 @@ export default function ProjectDetails44({ text1, text2, text3, interiorTitle1 =
                         <motion.div className="" variants={itemVariants}>
                             <div className='col-md-12' style={{ textAlign: locale === "ar" ? "right" : undefined }}>
                                 <div className="BlT1 nunito-text text-uppercase">{text1}</div>
-                                <div className="BlT2 text-uppercase">{text2}​</div>
+                                <h2 className="BlT2 text-uppercase">{text2}​</h2>
                                 <div className="BlT3">{text3}</div>
                             </div>
                         </motion.div>
@@ -247,7 +247,7 @@ export default function ProjectDetails44({ text1, text2, text3, interiorTitle1 =
                     {GalleryImagesWithNames1?.length > 0 && (
                         <>
 
-                            <div className='SbT1 col-md-12'>{interiorTitle1}</div>
+                            {interiorTitle1 && <h3 className='SbT1 col-md-12'>{interiorTitle1}</h3>}
                             <div className='col-md-12 PrDetSliderBox UniqueSliderBox' ref={sliderRef}>
                                 <Slider ref={slickRef} {...settings}>
                                     {GalleryImagesWithNames1.map((img, index) => (
@@ -282,7 +282,7 @@ export default function ProjectDetails44({ text1, text2, text3, interiorTitle1 =
 
                     {GalleryImagesWithNames?.length > 0 && (
                         <>
-                            <div className='SbT1 col-md-12'>{interiorTitle2}</div>
+                            {interiorTitle2 && <h3 className='SbT1 col-md-12'>{interiorTitle2}</h3>}
                             <div className='col-md-12 PrDetSliderBox UniqueSliderBox' ref={sliderRef}>
                                 <Slider ref={slickRef} {...settings}>
                                     {GalleryImagesWithNames.map((img, index) => (

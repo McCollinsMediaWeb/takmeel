@@ -86,7 +86,7 @@ export default function Header() {
             </div>
             <div className='HeaderBoxMiddle'>
               <Link href="/">
-                <img src='/logonew1.png' className='MainLogo' />
+                <img src='/logonew1.png' alt='Takmeel Developments - Home' className='MainLogo' />
               </Link>
 
             </div>

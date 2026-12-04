@@ -102,7 +102,7 @@ export default function PropertyForm({ projectName }) {
                     viewport={{ once: true, amount: 0.5 }}
                 >
                     <div className='text-center ppT1 nunito-text'>{t('subTitle')}</div>
-                    <div className='text-center ppT2'>{t('title')}</div>
+                    <h2 className='text-center ppT2'>{t('title')}</h2>
                 </motion.div>
                 <motion.div
                     initial={{ opacity: 0, y: 50 }}
