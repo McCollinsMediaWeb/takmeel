@@ -140,19 +140,23 @@ export default function Component6({ text1, text2, text3, GalleryImages }) {
                         {GalleryImages?.length > 0 ? (
                             <div className='col-md-12 PrDetSliderBox FxdHgtImage' ref={sliderRef}>
                                 <Slider ref={slickRef} {...settings}>
-                                    {GalleryImages?.map((img, index) => (
-                                        <div className='AbSliderItem' key={index} onClick={() => setOpen(true)}>
-                                            <div className='ImageBox'>
-                                                <Image
-                                                    src={`/${img}`}
-                                                    width={893}
-                                                    height={601}
-                                                    layout="responsive"
-                                                    alt="Takmeel"
-                                                />
+                                    {GalleryImages?.map((img, index) => {
+                                        const imgSrc = typeof img === 'string' ? img : img.src;
+                                        const imgAlt = typeof img === 'string' ? 'Takmeel' : (img.alt || 'Takmeel');
+                                        return (
+                                            <div className='AbSliderItem' key={index} onClick={() => setOpen(true)}>
+                                                <div className='ImageBox'>
+                                                    <Image
+                                                        src={`/${imgSrc}`}
+                                                        width={893}
+                                                        height={601}
+                                                        layout="responsive"
+                                                        alt={imgAlt}
+                                                    />
+                                                </div>
                                             </div>
-                                        </div>
-                                    ))}
+                                        );
+                                    })}
                                 </Slider>
 
                                 <Lightbox
@@ -161,7 +165,8 @@ export default function Component6({ text1, text2, text3, GalleryImages }) {
                                     plugins={[Video, Thumbnails, Zoom]}
                                     slides={
                                         GalleryImages?.map((img) => ({
-                                            src: `/${img}`,
+                                            src: `/${typeof img === 'string' ? img : img.src}`,
+                                            alt: typeof img === 'string' ? 'Takmeel' : (img.alt || 'Takmeel'),
                                         }))
                                     }
                                 />

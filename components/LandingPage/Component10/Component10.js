@@ -46,7 +46,7 @@ In Perfect Balance</div>
                                                         src="/uk1.jpg"
                                                         width={595}
                                                         height={436}
-                                                        alt="Takmeel"
+                                                        alt="Modern living room interior in a Divine Elements apartment"
                                                         priority
                                                         layout="responsive"
                                                     />

@@ -446,7 +446,7 @@ export default function Component8() {
                                                 src={currentType.levels[level]}
                                                 width={650}
                                                 height={287}
-                                                alt="Takmeel"
+                                                alt={currentType.levels[level] === "/plans/studio-level-1.png" ? "Studio apartment floor plan at Divine Elements, Dubai South" : "Takmeel"}
                                                 layout="responsive"
                                                 priority
                                             />

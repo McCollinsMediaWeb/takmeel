@@ -41,7 +41,7 @@ export default function Component3() {
                                         src="/test15.jpg"
                                         width={523}
                                         height={555}
-                                        alt="Takmeel"
+                                        alt="Divine Elements residential building exterior in Dubai South"
                                         layout="responsive"
                                     />
                                 </div>

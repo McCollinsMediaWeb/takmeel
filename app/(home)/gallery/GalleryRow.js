@@ -164,17 +164,19 @@ export default function GalleryRow({ t, text1, subTitle, GalleryImages }) {
                 <div ref={sliderRef} >
                     <Slider ref={slickRef} {...settings}>
                         {GalleryImages?.map((img, index) => {
+                            const imgSrc = typeof img === "string" ? img : img.src;
+                            const imgAlt = typeof img === "string" ? "Takmeel" : (img.alt || "Takmeel");
                             const randomVariant = animationVariants[Math.floor(Math.random() * animationVariants.length)];
                             return (
                                 <div key={index} className="" onClick={() => setOpen(true)}>
 
                                     <div className="GalleryImageBox">
                                         <Image
-                                            src={`/${img}`}
+                                            src={`/${imgSrc}`}
                                             width={2000}
                                             height={1125}
                                             layout="responsive"
-                                            alt="Takmeel"
+                                            alt={imgAlt}
                                             loading="lazy"
                                         />
                                     </div>
@@ -192,7 +194,8 @@ export default function GalleryRow({ t, text1, subTitle, GalleryImages }) {
                 plugins={[Video, Thumbnails, Zoom]}
                 slides={
                     GalleryImages?.map((img) => ({
-                        src: `/${img}`,
+                        src: `/${typeof img === "string" ? img : img.src}`,
+                        alt: typeof img === "string" ? "Takmeel" : (img.alt || "Takmeel"),
                     }))
                 }
             />

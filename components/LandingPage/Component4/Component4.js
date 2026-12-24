@@ -104,7 +104,7 @@ export default function Component4() {
                                     src="/test1.jpg"
                                     width={1440}
                                     height={768}
-                                    alt="Takmeel"
+                                    alt="Swimming pool and residential building at Divine Elements in Dubai South"
                                     priority
                                     layout="responsive"
                                 />

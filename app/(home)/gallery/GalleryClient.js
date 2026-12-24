@@ -293,8 +293,8 @@ export default function GalleryClient() {
         // text1: "A Glimpse Of Our Sales Centre",
         text1: t('section5.title'),
         GalleryImages: [
-            "divine/1.jpg",
-            "divine/2.jpg",
+            { src: "divine/1.jpg", alt: "Scale model of Divine Elements displayed at the Takmeel Developments sales centre" },
+            { src: "divine/2.jpg", alt: "Takmeel Developments sales centre and Divine Elements project model" },
             "divine/3.jpg",
             "divine/4.jpg",
             "divine/5.jpg",
@@ -318,10 +318,10 @@ export default function GalleryClient() {
             "divine/23.jpg",
             "divine/24.jpg",
             "divine/25.jpg",
-            "divine/26.jpg",
-            "divine/27.jpg",
-            "divine/28.jpg",
-            "divine/29.jpg",
+            { src: "divine/26.jpg", alt: "Divine Elements project launch display at a Takmeel Developments event" },
+            { src: "divine/27.jpg", alt: "Divine Elements project launch event with attendees" },
+            { src: "divine/28.jpg", alt: "Divine Elements project branding at a launch event" },
+            { src: "divine/29.jpg", alt: "Architectural model of Divine Elements apartments in Dubai South" },
 
         ]
     };
